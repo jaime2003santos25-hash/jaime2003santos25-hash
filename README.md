@@ -1,70 +1,41 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=200&section=header&text=Jayme%20Santos&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Tecnologia%20%7C%20Desenvolvimento%20de%20Software&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Jayme Santos | Tecnologia e Desenvolvimento de Software" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=180&section=header&text=Jayme%20Santos&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20J%C3%BAnior%20%7C%20Java%2C%20Spring%20Boot%20e%20React&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Jayme Santos | Desenvolvedor Full Stack Júnior" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Jayme!;Desenvolvimento+de+Software;Tecnologia%2C+IA+e+Automa%C3%A7%C3%A3o" alt="Olá, eu sou o Jayme! Desenvolvimento de software, tecnologia, IA e automação." />
-</p>
+# Olá, eu sou o Jayme Santos
 
----
+Estudante de **Gestão em TI** em São Paulo e desenvolvedor full stack júnior em formação. Gosto de **construir sistemas**: APIs, interfaces que consomem essas APIs e projetos que saem do papel.
 
-## Sobre mim
+Busco uma oportunidade de **estágio ou júnior em desenvolvimento** para evoluir com código real, revisão e boas práticas.
 
-- Estudante de **Tecnologia da Informação**.
-- Compartilho projetos de desenvolvimento de software, aplicações web, sistemas, inteligência artificial e automação.
+## Stack
 
----
-
-## Tecnologias
-
-<p align="center">
-  <b>Front-end</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css&theme=dark" alt="JavaScript, TypeScript, React, HTML e CSS" />
-</p>
-
-<p align="center">
-  <b>Back-end e dados</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,dotnet,mysql&theme=dark" alt="Java, Spring, Python, .NET e MySQL" />
-</p>
-
-<p align="center">
-  <b>Ferramentas</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git e GitHub" />
-</p>
-
----
+- **Back-end:** Java, Spring Boot, APIs REST
+- **Front-end:** React, Next.js, TypeScript, JavaScript, HTML e CSS
+- **Mobile:** React Native
+- **Dados:** SQL, PostgreSQL e MySQL
+- **IA e automação:** Python e integração com LLMs
+- **Ferramentas:** Git, GitHub, VS Code e Postman
 
 ## Projetos em destaque
 
-**Sistemas e aplicações web**
-- [Sistema de Livraria: front-end](https://github.com/jaime2003santos25-hash/Sistema-Livraria-FrontEnd) — interface para gerenciamento e consulta de livros.
-- [Outro projeto de livraria](https://github.com/jaime2003santos25-hash/sistemalivraria-) — projeto em Java.
-- [Axion Code: front-end](https://github.com/jaime2003santos25-hash/Axion_Code_Front-End) — projeto em TypeScript.
-- [Sistema de empresas](https://github.com/jaime2003santos25-hash/Sistema-de-empresas-) — Java e Spring Web.
-- [Cadastro de alunos](https://github.com/jaime2003santos25-hash/Cadastro-de-alunos2026) — ASP.NET MVC.
-- [Boletim em Java](https://github.com/jaime2003santos25-hash/Boletim-em-Java-) — Java.
-- [Nobre Caipira do Brasil](https://github.com/jaime2003santos25-hash/Nobre_Caipira_do_Brasil) — TypeScript.
-- [Whatch Store](https://github.com/jaime2003santos25-hash/Whatch_Store) — CSS.
+- **[AsyncEval](https://github.com/jaime2003santos25-hash/AsyncEval)** — benchmark em Python criado para um hackathon da Micro1. Avalia agentes de IA em tarefas assíncronas com correção automática por código, resultados e análise de falhas documentados.
+- **[Banco-BNA-](https://github.com/jaime2003santos25-hash/Banco-BNA-)** — sistema bancário com API Spring Boot em camadas, dashboard web e scripts SQL.
+- **[Sistema Livraria — Back-End](https://github.com/jaime2003santos25-hash/Sistema-Livraria-Back-End)** e **[Front-End](https://github.com/jaime2003santos25-hash/Sistema-Livraria-FrontEnd)** — sistema full stack de livraria com API Java/Spring Boot, MySQL e interface React. Projeto desenvolvido individualmente.
+- **[Mobiliza-TCC](https://github.com/jaime2003santos25-hash/Mobiliza-TCC)** — conceito de mobilidade urbana do meu TCC: cartão de ônibus digital no celular, com validação da viagem por NFC ao aproximar da catraca. App React Native com autenticação JWT, PostgreSQL e testes automatizados.
+- **[Nobre Caipira do Brasil](https://github.com/jaime2003santos25-hash/Nobre_Caipira_do_Brasil)** — landing page/loja real em Next.js e TypeScript, em desenvolvimento, com catálogo e carrinho.
 
-**Inteligência artificial e automação**
-- [Assistente de voz com IA](https://github.com/jaime2003santos25-hash/Assistente-de-voz-IA-em-Python-) — projeto em Python.
-- [Gerador de imagens com IA](https://github.com/jaime2003santos25-hash/Gerador-de-imagem-IA-com-Python-) — projeto em Python.
-- [FOCA AI](https://github.com/jaime2003santos25-hash/FOCA_AI-) — Python.
-- [Smart Trash AI 2026](https://github.com/jaime2003santos25-hash/Smart-_Trash-_AI_2026) — TypeScript.
-- [AsyncEval](https://github.com/jaime2003santos25-hash/AsyncEval) — projeto em Python identificado como Micro1 (Hackathon).
+## Atualmente
 
----
+- Cursando Gestão em TI e programação presencial à noite
+- Aprofundando Java, Spring Boot, testes automatizados e boas práticas de Git
+- Estudando inglês todos os dias
+- Evoluindo a landing page da Nobre Caipira do Brasil
 
 ## Contato
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jayme-santos"><img src="https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn de Jayme Santos" /></a>
-</p>
+- **LinkedIn:** [linkedin.com/in/jayme-santos](https://www.linkedin.com/in/jayme-santos)
+- **Localização:** São Paulo/SP
+- Aberto a estágio/júnior presencial, híbrido ou remoto
 
----
-
-<p align="center">Explore meus repositórios para conhecer os projetos e suas documentações.</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" alt="" />
-</p>
+> Transformando ideias em código — um sistema de cada vez.
