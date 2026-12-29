@@ -68,18 +68,6 @@ $ jaymefetch
 
 ---
 
-### 📌 Projetos em destaque
-
-| Projeto | O que é | Stack |
-|---|---|---|
-| **[AsyncEval](https://github.com/jaime2003santos25-hash/AsyncEval)** | Benchmark que avalia agentes de IA em tarefas assíncronas, criado para um hackathon da Micro1 | Python |
-| **[Banco-BNA-](https://github.com/jaime2003santos25-hash/Banco-BNA-)** | Sistema bancário com API em camadas, dashboard web e scripts SQL | Java · Spring Boot · SQL |
-| **[Sistema Livraria — Back-End](https://github.com/jaime2003santos25-hash/Sistema-Livraria-Back-End)** e **[Front-End](https://github.com/jaime2003santos25-hash/Sistema-Livraria-FrontEnd)** | Sistema full stack de livraria, desenvolvido individualmente | Java · Spring Boot · MySQL · React |
-| **[Mobiliza-TCC](https://github.com/jaime2003santos25-hash/Mobiliza-TCC)** | Conceito do meu TCC: cartão de ônibus digital no celular, com validação da viagem por NFC na catraca | React Native · TypeScript · PostgreSQL |
-| **[Nobre Caipira do Brasil](https://github.com/jaime2003santos25-hash/Nobre_Caipira_do_Brasil)** · [site no ar](https://nobre-caipira-do-brasil.vercel.app/) | Loja real com catálogo, busca, filtros e carrinho com pedido pelo WhatsApp | Next.js · TypeScript |
-
----
-
 ### 📊 Minhas estatísticas no GitHub
 
 <p align="center">
