@@ -5,11 +5,6 @@
 <h1 align="center">Olá, eu sou o Jayme! 👋</h1>
 
 <p align="center">
-  <strong>Estudante de Gestão em TI e desenvolvedor full stack júnior de São Paulo/SP</strong><br/>
-  Gosto de construir sistemas: APIs, interfaces que consomem essas APIs e projetos que saem do papel.
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/jayme-santos"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/S%C3%A3o_Paulo%2FSP-0F172A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="São Paulo/SP" />
   <img src="https://img.shields.io/badge/Open_to_work-16A34A?style=for-the-badge&logo=github&logoColor=white" alt="Open to work" />
@@ -37,16 +32,6 @@ $ jaymefetch
                            Buscando:   Estágio / Júnior em desenvolvimento
                            Modalidade: Presencial, híbrido ou remoto
 ```
-
----
-
-### 🚀 No que estou trabalhando agora
-
-- 🎓 Cursando **Gestão em TI** na Faculdade São Francisco de Assis e programação presencial à noite
-- 🛠️ Evoluindo a **[Nobre Caipira do Brasil](https://nobre-caipira-do-brasil.vercel.app/)**, loja real em Next.js com catálogo e carrinho, já publicada
-- 🌱 Aprofundando **Java, Spring Boot, testes automatizados** e boas práticas de Git
-- 💬 Estudando **inglês todos os dias**
-- 🤝 Aberto a oportunidades de **estágio ou júnior em desenvolvimento**
 
 ---
 
