@@ -1,10 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=190&section=header&text=Jayme%20Santos&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack%20J%C3%BAnior%20em%20forma%C3%A7%C3%A3o&descSize=17&descAlignY=57&animation=fadeIn" width="100%" alt="Jayme Santos — Desenvolvedor Full Stack Júnior em formação" />
-</p>
-
-<h1 align="center">Olá, eu sou o Jayme! 👋</h1>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/jayme-santos"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/S%C3%A3o_Paulo%2FSP-0F172A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="São Paulo/SP" />
   <img src="https://img.shields.io/badge/Open_to_work-16A34A?style=for-the-badge&logo=github&logoColor=white" alt="Open to work" />
@@ -82,9 +76,5 @@ $ jaymefetch
 ---
 
 <p align="center">
-  <em>Transformando ideias em código — um sistema de cada vez.</em>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:1E3A8A,100:0F172A&height=90&section=footer" width="100%" alt="" />
+  <em>Transformando ideias em código</em>
 </p>
